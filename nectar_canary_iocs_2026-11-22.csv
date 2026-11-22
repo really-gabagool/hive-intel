@@ -1,0 +1,95 @@
+indicator,type,roles,first_seen_utc,seen_on,notes
+186.241.117.180,ipv4,llm-endpoint-validator,2026-11-21T18:49:47Z,nectar-s4,LLM inference test prompt
+164.90.188.185,ipv4,env-harvester,2026-11-21T21:25:55Z,nectar-s4,Vite/.env/proc-environ/actuator secret harvest
+188.40.126.118,ipv4,vite-rce-stealer-probe,2026-11-21T21:26:53Z,nectar-s4,Vite import.meta.glob RCE; payload reads ~/.claude ~/.codex ~/.gemini ~/.aws ~/.kube etc
+94.24.55.131,ipv4,aws-canary-key-abuse;vite-rce-stealer-probe,2026-11-21T21:26:54Z,canarytoken-074681445850;canarytoken-265413946651;nectar-s4,AS34358 Cyber_Folks SRL; Boto3/1.44.9; DescribeParameters | AS34358 Cyber_Folks SRL; Boto3/1.44.9; InvokeModel | AS34358 Cyber_Folks SRL; Boto3/1.44.9; ListClusters | AS34358 Cyber_Folks SRL; Boto3/1.44.9; ListFunctions20150331 | AS34358 Cyber_Folks SRL; Boto3/1.44.9; ListSecrets | AS34358 Cyber_Folks SRL; python-httpx/0.28.1; Converse | AS34358 Cyber_Folks SRL; python-httpx/0.28.1; InvokeModel | 
+20.240.201.114,ipv4,aws-canary-key-abuse;vite-rce-stealer-probe,2026-11-21T21:28:13Z,canarytoken-074681445850;canarytoken-265413946651;nectar-s4,AS8075 Microsoft Corporation; Boto3/1.44.9; InvokeModel | AS8075 Microsoft Corporation; Boto3/1.44.9; ListBuckets | AS8075 Microsoft Corporation; Boto3/1.44.9; ListClusters | AS8075 Microsoft Corporation; Boto3/1.44.9; ListFunctions20150331 | AS8075 Microsoft Corporation; Boto3/1.44.9; ListSecrets | AS8075 Microsoft Corporation; python-httpx/0.28.1; Converse | AS8075 Microsoft Corporation; python-
+185.177.72.29,ipv4,config-harvester,2026-11-21T21:59:37Z,nectar-s4,"/mcp.json + 50 config backup paths, curl/8.7.1"
+45.112.149.170,ipv4,llm-endpoint-validator,2026-11-22T03:06:57Z,nectar-s3;nectar-s4,LLM inference/validation probes (ROUTER_OK / tool-call test)
+35.232.229.118,ipv4,aws-canary-key-abuse,2026-11-22T03:42:29Z,canarytoken-074681445850;canarytoken-265413946651,AS396982 Google LLC; Boto3/1.44.9; DescribeParameters | AS396982 Google LLC; Boto3/1.44.9; InvokeModel | AS396982 Google LLC; Boto3/1.44.9; ListBuckets | AS396982 Google LLC; Boto3/1.44.9; ListSecrets | AS396982 Google LLC; python-httpx/0.28.1; InvokeModel
+37.60.247.177,ipv4,aws-canary-key-abuse,2026-11-22T03:43:21Z,canarytoken-074681445850;canarytoken-265413946651,AS51167 Contabo GmbH; Boto3/1.44.9; DescribeParameters | AS51167 Contabo GmbH; Boto3/1.44.9; InvokeModel | AS51167 Contabo GmbH; Boto3/1.44.9; ListFunctions20150331 | AS51167 Contabo GmbH; python-httpx/0.28.1; GetCallerIdentity | AS51167 Contabo GmbH; python-httpx/0.28.1; InvokeModel | AS51167 Contabo GmbH; python-httpx/0.28.1; ListAttachedUserPolicies
+206.81.100.145,ipv4,aws-canary-key-abuse,2026-11-22T03:44:07Z,canarytoken-074681445850;canarytoken-265413946651,AS8046 NapaNet; Boto3/1.44.9; DescribeParameters | AS8046 NapaNet; Boto3/1.44.9; InvokeModel | AS8046 NapaNet; Boto3/1.44.9; ListAttachedUserPolicies | AS8046 NapaNet; Boto3/1.44.9; ListClusters | AS8046 NapaNet; Boto3/1.44.9; ListFunctions20150331 | AS8046 NapaNet; Boto3/1.44.9; ListGroupsForUser | AS8046 NapaNet; Boto3/1.44.9; ListSecrets | AS8046 NapaNet; Boto3/1.44.9; ListUserPolicies | AS8046
+103.215.75.173,ipv4,llm-endpoint-validator,2026-11-22T04:50:33Z,nectar-s4,LLM inference test prompt
+87.192.41.180,ipv4,claude-cred-traversal,2026-11-22T08:56:35Z,nectar-s3;nectar-s4,path traversal for ~/.claude/.credentials.json
+5.189.165.83,ipv4,env-harvester,2026-11-22T09:07:08Z,nectar-s4,Vite/.env/proc-environ/actuator secret harvest
+91.98.33.179,ipv4,aws-canary-key-abuse,2026-11-22T09:10:14Z,canarytoken-074681445850;canarytoken-265413946651,AS24940 Hetzner Online GmbH; Boto3/1.44.9; DescribeParameters | AS24940 Hetzner Online GmbH; Boto3/1.44.9; GetCallerIdentity | AS24940 Hetzner Online GmbH; Boto3/1.44.9; InvokeModel | AS24940 Hetzner Online GmbH; Boto3/1.44.9; ListClusters
+43.134.172.85,ipv4,env-harvester;llm-endpoint-validator,2026-11-22T09:10:55Z,nectar-s3;nectar-s4,LLM inference test prompt | Vite/.env/proc-environ/actuator secret harvest
+2a01:4f8:c013:5662::1,ipv6,aws-canary-key-abuse,2026-11-22T09:11:02Z,canarytoken-074681445850,AS24940 Hetzner Online GmbH; Boto3/1.44.9; ListSecrets | AS24940 Hetzner Online GmbH; python-httpx/0.28.1; ListSecrets
+150.109.18.216,ipv4,aws-canary-key-abuse,2026-11-22T10:46:36Z,canarytoken-074681445850,"AS132203 Tencent Building, Kejizhongyi Avenue; Boto3/1.43.114; GetCallerIdentity"
+43.163.118.228,ipv4,aws-canary-key-abuse,2026-11-22T10:47:09Z,canarytoken-074681445850,"AS132203 Tencent Building, Kejizhongyi Avenue; Boto3/1.43.114; DescribeParameters | AS132203 Tencent Building, Kejizhongyi Avenue; Boto3/1.43.114; ListBuckets | AS132203 Tencent Building, Kejizhongyi Avenue; Boto3/1.43.114; ListFoundationModels | AS132203 Tencent Building, Kejizhongyi Avenue; Boto3/1.43.114; ListSecrets"
+43.156.248.66,ipv4,aws-canary-key-abuse,2026-11-22T10:51:21Z,canarytoken-074681445850,"AS132203 Tencent Building, Kejizhongyi Avenue; Boto3/1.43.114; Converse"
+158.23.162.152,ipv4,env-harvester,2026-11-22T11:24:20Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+165.140.238.132,ipv4,env-harvester,2026-11-22T11:36:33Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+58.230.189.186,ipv4,llm-endpoint-validator,2026-11-22T13:40:47Z,nectar-s4,LLM inference test prompt
+62.171.136.158,ipv4,env-harvester,2026-11-22T14:42:24Z,nectar-s4,Vite/.env/proc-environ/actuator secret harvest
+169.231.54.12,ipv4,env-harvester,2026-11-22T15:25:01Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+45.192.213.3,ipv4,vite-rce-stealer-probe,2026-11-22T15:25:49Z,nectar-s3,Vite import.meta.glob RCE; payload reads ~/.claude ~/.codex ~/.gemini ~/.aws ~/.kube etc
+192.98.127.73,ipv4,aws-canary-key-abuse;vite-rce-stealer-probe,2026-11-22T15:25:50Z,canarytoken-265413946651;nectar-s3,"AS204279 Eltrona Interdiffusion S.A.; Boto3/1.44.9; DescribeParameters | Vite RCE probe, X11 UA cluster (same infra as AWS canary key users)"
+2.29.0.89,ipv4,env-harvester,2026-11-22T15:26:00Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+15.252.98.45,ipv4,env-harvester,2026-11-22T15:26:03Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+185.182.184.26,ipv4,env-harvester,2026-11-22T15:31:40Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+66.245.172.17,ipv4,env-harvester,2026-11-22T17:24:18Z,nectar-s4,Vite/.env/proc-environ/actuator secret harvest
+43.228.157.56,ipv4,env-harvester,2026-11-22T19:38:49Z,nectar-s4,Vite/.env/proc-environ/actuator secret harvest
+49.232.102.49,ipv4,env-harvester,2026-11-22T20:15:49Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+129.212.191.119,ipv4,vite-rce-stealer-probe,2026-11-22T20:18:16Z,nectar-s3,Vite import.meta.glob RCE; payload reads ~/.claude ~/.codex ~/.gemini ~/.aws ~/.kube etc
+195.136.69.169,ipv4,aws-canary-key-abuse;vite-rce-stealer-probe,2026-11-22T20:18:17Z,canarytoken-265413946651;nectar-s3,"AS35115 BESTGO.PL SP. Z O.O.; Boto3/1.44.9; DescribeParameters | AS35115 BESTGO.PL SP. Z O.O.; Boto3/1.44.9; InvokeModel | Vite RCE probe, X11 UA cluster (same infra as AWS canary key users)"
+23.88.63.188,ipv4,env-harvester,2026-11-22T20:18:22Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+51.254.124.101,ipv4,env-harvester,2026-11-22T20:18:22Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+145.241.223.145,ipv4,env-harvester,2026-11-22T20:18:22Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+31.70.151.177,ipv4,env-harvester,2026-11-22T20:18:23Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+174.138.183.88,ipv4,env-harvester,2026-11-22T20:18:23Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+159.89.94.232,ipv4,env-harvester,2026-11-22T20:18:23Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+137.184.170.85,ipv4,env-harvester,2026-11-22T20:18:23Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+144.202.52.123,ipv4,env-harvester,2026-11-22T20:18:24Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+98.70.32.107,ipv4,env-harvester,2026-11-22T20:18:24Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+20.244.12.77,ipv4,env-harvester,2026-11-22T20:18:24Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+65.2.143.213,ipv4,env-harvester,2026-11-22T20:18:24Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+13.207.164.202,ipv4,env-harvester,2026-11-22T20:18:24Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+34.143.153.204,ipv4,env-harvester,2026-11-22T20:18:25Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+188.166.224.45,ipv4,env-harvester,2026-11-22T20:18:25Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+163.176.41.61,ipv4,env-harvester,2026-11-22T20:18:25Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+43.157.211.169,ipv4,env-harvester,2026-11-22T20:18:28Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+178.104.73.250,ipv4,aws-canary-key-abuse,2026-11-22T20:19:57Z,canarytoken-265413946651,AS24940 Hetzner Online GmbH; Boto3/1.44.9; InvokeModel | AS24940 Hetzner Online GmbH; Boto3/1.44.9; ListAttachedUserPolicies | AS24940 Hetzner Online GmbH; Boto3/1.44.9; ListFunctions20150331 | AS24940 Hetzner Online GmbH; Boto3/1.44.9; ListGroupsForUser | AS24940 Hetzner Online GmbH; Boto3/1.44.9; ListSecrets | AS24940 Hetzner Online GmbH; Boto3/1.44.9; ListUserPolicies
+86.125.220.199,ipv4,aws-canary-key-abuse,2026-11-22T20:19:58Z,canarytoken-265413946651,AS8708 DIGI ROMANIA S.A.; Boto3/1.44.9; GetCallerIdentity | AS8708 DIGI ROMANIA S.A.; Boto3/1.44.9; ListClusters
+185.175.46.92,ipv4,aws-canary-key-abuse,2026-11-22T20:20:48Z,canarytoken-265413946651,AS50340 JSC Selectel; Boto3/1.44.9; ListClusters | AS50340 JSC Selectel; Boto3/1.44.9; ListFunctions20150331
+177.200.44.92,ipv4,aws-canary-key-abuse,2026-11-22T20:20:50Z,canarytoken-265413946651,AS266539 LINQ TELECOMUNICACOES; Boto3/1.44.9; DescribeParameters | AS266539 LINQ TELECOMUNICACOES; Boto3/1.44.9; InvokeModel
+115.84.170.14,ipv4,aws-canary-key-abuse;vite-rce-stealer-probe,2026-11-22T20:20:53Z,canarytoken-265413946651;nectar-s3,"AS140687 I Seven; Boto3/1.44.9; InvokeModel | AS140687 I Seven; Boto3/1.44.9; ListBuckets | Vite RCE probe, X11 UA cluster (same infra as AWS canary key users)"
+45.202.5.25,ipv4,aws-canary-key-abuse,2026-11-22T20:20:56Z,canarytoken-265413946651,AS4907 IENS TECHNOLOGY PTE. LTD; Boto3/1.44.9; DescribeParameters | AS4907 IENS TECHNOLOGY PTE. LTD; Boto3/1.44.9; InvokeModel | AS4907 IENS TECHNOLOGY PTE. LTD; Boto3/1.44.9; ListAttachedUserPolicies | AS4907 IENS TECHNOLOGY PTE. LTD; Boto3/1.44.9; ListFunctions20150331 | AS4907 IENS TECHNOLOGY PTE. LTD; Boto3/1.44.9; ListGroupsForUser | AS4907 IENS TECHNOLOGY PTE. LTD; Boto3/1.44.9; ListSecrets 
+186.115.220.210,ipv4,aws-canary-key-abuse,2026-11-22T20:21:09Z,canarytoken-265413946651,AS3816 COLOMBIA TELECOMUNICACIONES S.A. ESP BIC; Boto3/1.44.9; ListClusters
+179.127.11.202,ipv4,vite-rce-stealer-probe,2026-11-22T20:21:39Z,nectar-s3,Vite import.meta.glob RCE; payload reads ~/.claude ~/.codex ~/.gemini ~/.aws ~/.kube etc
+139.159.212.171,ipv4,env-harvester,2026-11-22T20:22:11Z,nectar-s3,Vite/.env/proc-environ/actuator secret harvest
+2a06:4944:17fe:5300:e284:642d:4a6a:9395,ipv6,aws-canary-key-abuse,2026-11-22T20:23:43Z,canarytoken-265413946651,AS204279 Eltrona Interdiffusion S.A.; Boto3/1.44.9; ListSecrets
+135.136.38.43,ipv4,aws-canary-key-abuse,2026-11-22T22:18:11Z,canarytoken-074681445850,AS9009 M247 Europe SRL; Boto3/1.43.123; GetCallerIdentity
+2c370a35aa56df0d28ca0a16aa85e5e4dd335eb8522d0b15ed175610f29107fb,sha256,cowrie-file_download,2026-11-19T23:26:51Z,fin-api-02;sensor-2-sgp,"src: 109.160.32.117, 109.160.32.130, 109.160.32.133, 109.160.32.135, 109.160.32.136, 109.160.32.137"
+c6f1676734b35a3c26274cdcdedc4a34ead3d0b815ab6d06afd4a58a55baf13c,sha256,cowrie-file_download,2026-11-19T23:26:55Z,fin-api-02;sensor-2-sgp,"src: 109.160.32.133, 109.160.32.136, 109.160.32.137, 109.160.32.149, 109.160.32.150, 109.160.32.159"
+203c2a9231a809af86d572a1619d205e8650f2121c9a2668c142eda50e9bcade,sha256,cowrie-file_download,2026-11-19T23:32:06Z,fin-api-02,src: 109.160.32.133
+6f403cce6bb38bd0a424f416cc7250372dd3977d6f4740cd1db4ab569400a8ac,sha256,cowrie-file_download,2026-11-20T00:36:12Z,sensor-2-sgp,"src: 109.160.32.163, 109.160.32.164, 109.160.32.165"
+1d8dee0b64a25ac3dcb430e6d2802b928b08efac54ee73c5d1e5365f6a9f86ff,sha256,cowrie-file_download,2026-11-20T00:39:33Z,sensor-2-sgp,src: 109.160.32.164
+79b0447928d0675f2b6f19b95ffcde683236f2bcd7d46a97da178a9648978549,sha256,cowrie-file_download,2026-11-20T01:15:48Z,fin-api-02;sensor-2-sgp,"src: 109.160.32.117, 109.160.32.130, 109.160.32.135, 109.160.32.148, 109.160.32.163, 109.160.32.164"
+d2c484ba36b5db5187a23f1cf8136c59da899d45066afc4fc4eea2a312cb4bb7,sha256,cowrie-file_download,2026-11-20T01:20:49Z,sensor-2-sgp,src: 109.160.32.164
+ee031317f57c2d729af2ce3ed0bf0591c8364e8e010b5f8b82dd8f2734bec6af,sha256,cowrie-file_download,2026-11-20T02:34:11Z,sensor-2-sgp,"src: 109.160.32.137, 109.160.32.149, 109.160.32.159, 109.160.32.46"
+0dbdf255875b6f54c800c76b1b4d7b2b0c6c0b0c1fcbbbc4192c0a6da4e3bdd4,sha256,cowrie-file_download,2026-11-20T02:39:21Z,sensor-2-sgp,src: 109.160.32.46
+dfdd0c7d84b0352d977d742e8e20288f3d172058513714a209f7b91059dc9c3f,sha256,cowrie-file_download,2026-11-20T03:44:17Z,sensor-2-sgp,src: 109.160.32.46
+078aab58359b91f1416405c9239c7549f859ffe717802a83e346ea75392fd88d,sha256,cowrie-file_upload,2026-11-20T04:54:30Z,sensor-2-sgp,src: 195.20.19.51
+59dd904251437b4828dcdbdc79db95bdd9193261efb19f55480722ffb969af12,sha256,cowrie-file_upload,2026-11-20T05:42:23Z,fin-api-02,"src: 109.160.32.135, 109.160.32.136, 109.160.32.148, 109.160.32.149, 109.160.32.159, 109.160.32.47"
+0ff23a77abba239a50412c720b2e423fcb3fb00e2362189cafa116eeb9bdce27,sha256,cowrie-file_upload,2026-11-20T06:51:58Z,fin-api-02;sensor-2-sgp,"src: 91.222.174.13, 94.26.104.43"
+b02337d82c44ed46e5b186bd54cde717be39da81a29fb332090d10a5c444ccb6,sha256,cowrie-file_upload,2026-11-20T06:52:21Z,fin-api-02;sensor-2-sgp,"src: 91.222.174.13, 94.26.104.43"
+6fddaa099096c0caee183e4bb95e9fe79003e6ae6dc41d6b1aa3b4aec221bd38,sha256,cowrie-file_upload,2026-11-20T06:52:32Z,fin-api-02;sensor-2-sgp,"src: 91.222.174.13, 94.26.104.43"
+917504181f645bec7b71f180e5949180edc3c35b0c0593f64e3894fd7de54a8a,sha256,cowrie-file_download,2026-11-20T08:17:13Z,sensor-2-sgp,src: 109.160.32.163
+385d11aadd78f6a7ba9198c951c3b110366a718c49258cccbac02a896d1dfbf6,sha256,cowrie-file_download,2026-11-20T08:39:51Z,fin-api-02;sensor-2-sgp,"src: 77.239.124.63, 77.239.124.68, 77.239.124.73"
+1522873a346e37af05e1682020d54614e77ae0f7b9c450582e38fbf1a97e1448,sha256,cowrie-file_download,2026-11-20T08:48:43Z,sensor-2-sgp,src: 109.160.32.163
+a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2,sha256,cowrie-file_download,2026-11-20T09:19:01Z,fin-api-02;sensor-2-sgp,"src: 152.32.225.199, 197.243.14.52"
+240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9,sha256,cowrie-file_download,2026-11-20T15:42:51Z,sensor-2-sgp,src: 77.239.124.70
+48ff4b3ab54e43783431ff0759e53018fbbc35327a939414f4bd8a8e6fb7e57c,sha256,cowrie-file_upload,2026-11-21T01:28:22Z,fin-api-02,"src: 109.160.32.175, 109.160.32.177"
+0980b29bdac6b74fb3a4875a3215373c4ea392bc4a60a7bf931ad888ba063741,sha256,cowrie-file_upload,2026-11-21T01:28:26Z,fin-api-02,"src: 109.160.32.130, 109.160.32.150, 109.160.32.175, 109.160.32.177"
+659e4c41d42d93cf7bed5744335cbfce81868b7b5f16eaefccad896e1e188a14,sha256,cowrie-file_download,2026-11-21T12:55:21Z,sensor-2-sgp,src: 109.160.32.159
+9f930935f4051a18b36ac8ea7091bc7148afa40be9d6b65e1b9b4801512c4b4b,sha256,cowrie-file_download,2026-11-21T13:18:40Z,sensor-2-sgp,src: 109.160.32.159
+85931fa2099f0208a23f89843f50b096c16b3b84da91f65a8fc46674573f8912,sha256,cowrie-file_download,2026-11-21T16:10:09Z,sensor-2-sgp,src: 109.160.32.117
+ba9add326cedf5840e89dacb07094320505681d36efa52488ef37ed2a9db751e,sha256,cowrie-file_download,2026-11-21T20:29:41Z,sensor-2-sgp,src: 109.160.32.137
+8c1176deb885ea04afa0dca706d2d1c86cc4661b39e24abbe10dcf2521417cd8,sha256,cowrie-file_download,2026-11-21T20:34:57Z,sensor-2-sgp,src: 109.160.32.137
+111a64fb1ddab129863ff7f967cd9f33e582b5b2d027d560a8d22ae6eb82ec60,sha256,cowrie-file_download,2026-11-22T02:19:35Z,sensor-2-sgp,src: 109.160.32.149
+f40ef3cf18a5b58d8d92edd60b934414bc77fe789a8f83d9554c6628cf810172,sha256,cowrie-file_download,2026-11-22T02:24:53Z,sensor-2-sgp,src: 109.160.32.149
+1f4f09b6735266869cba4d7fabecc3e16864d01782540f2b5738ff0a2788fd73,sha256,cowrie-file_download,2026-11-22T10:16:57Z,sensor-2-sgp,src: 109.160.32.165
+06fec584f06eab268dc99db080e43214ecd2f464fa0c64875f172920f2effa27,sha256,cowrie-file_download,2026-11-22T11:27:54Z,sensor-2-sgp,src: 109.160.32.165
+25c34c028f0c119da251ca5d17020df79a030c7c3b86c5a8df699065016a21a2,sha256,cowrie-file_upload,2026-11-22T14:56:58Z,fin-api-02,src: 91.222.174.13
+486d258731b76f0922d79542593cc97880100f589028743a0a79b7380c19ee31,sha256,cowrie-file_upload,2026-11-22T15:34:31Z,fin-api-02,"src: 109.160.32.130, 109.160.32.150"
