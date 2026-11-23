@@ -1,0 +1,33 @@
+indicator,type,cluster,role,evidence,first_seen_utc
+78.153.140.147,ipv4,"Androxgh0st (AS202306 HOSTGLOBAL.PLUS, London)","harvest .env + use AWS key (SES ListVerifiedEmailAddresses, CreateUser)",NECTAR /.env + POST 0x[]=androxgh0st; canary alerts,2026-11-23T00:08:57Z
+78.153.140.148,ipv4,"Androxgh0st (AS202306 HOSTGLOBAL.PLUS, London)","harvest .env + use AWS key (SES ListVerifiedEmailAddresses, CreateUser)",NECTAR /.env + POST 0x[]=androxgh0st; canary alerts,2026-11-23T00:33:06Z
+115.84.170.14,ipv4,AI-credential stealer / LLMjacking botnet,AWS canary key use (Boto3/1.44.9; InvokeModel/ListSecrets/etc); Vite import.meta.glob RCE / AI-agent credential stealer,canary CSV and/or NECTAR,2026-11-21..23
+129.212.191.119,ipv4,AI-credential stealer / LLMjacking botnet,Vite import.meta.glob RCE / AI-agent credential stealer,canary CSV and/or NECTAR,2026-11-21..23
+177.200.44.92,ipv4,AI-credential stealer / LLMjacking botnet,AWS canary key use (Boto3/1.44.9; InvokeModel/ListSecrets/etc); Vite import.meta.glob RCE / AI-agent credential stealer,canary CSV and/or NECTAR,2026-11-21..23
+178.104.73.250,ipv4,AI-credential stealer / LLMjacking botnet,AWS canary key use (Boto3/1.44.9; InvokeModel/ListSecrets/etc),canary CSV and/or NECTAR,2026-11-21..23
+179.127.11.202,ipv4,AI-credential stealer / LLMjacking botnet,Vite import.meta.glob RCE / AI-agent credential stealer,canary CSV and/or NECTAR,2026-11-21..23
+185.175.46.92,ipv4,AI-credential stealer / LLMjacking botnet,AWS canary key use (Boto3/1.44.9; InvokeModel/ListSecrets/etc); Vite import.meta.glob RCE / AI-agent credential stealer,canary CSV and/or NECTAR,2026-11-21..23
+186.115.220.210,ipv4,AI-credential stealer / LLMjacking botnet,AWS canary key use (Boto3/1.44.9; InvokeModel/ListSecrets/etc),canary CSV and/or NECTAR,2026-11-21..23
+188.40.126.118,ipv4,AI-credential stealer / LLMjacking botnet,Vite import.meta.glob RCE / AI-agent credential stealer,canary CSV and/or NECTAR,2026-11-21..23
+192.98.127.73,ipv4,AI-credential stealer / LLMjacking botnet,AWS canary key use (Boto3/1.44.9; InvokeModel/ListSecrets/etc); Vite import.meta.glob RCE / AI-agent credential stealer,canary CSV and/or NECTAR,2026-11-21..23
+195.136.69.169,ipv4,AI-credential stealer / LLMjacking botnet,AWS canary key use (Boto3/1.44.9; InvokeModel/ListSecrets/etc); Vite import.meta.glob RCE / AI-agent credential stealer,canary CSV and/or NECTAR,2026-11-21..23
+20.240.201.114,ipv4,AI-credential stealer / LLMjacking botnet,AWS canary key use (Boto3/1.44.9; InvokeModel/ListSecrets/etc); Vite import.meta.glob RCE / AI-agent credential stealer,canary CSV and/or NECTAR,2026-11-21..23
+35.232.229.118,ipv4,AI-credential stealer / LLMjacking botnet,AWS canary key use (Boto3/1.44.9; InvokeModel/ListSecrets/etc); Vite import.meta.glob RCE / AI-agent credential stealer,canary CSV and/or NECTAR,2026-11-21..23
+37.60.247.177,ipv4,AI-credential stealer / LLMjacking botnet,AWS canary key use (Boto3/1.44.9; InvokeModel/ListSecrets/etc),canary CSV and/or NECTAR,2026-11-21..23
+45.192.213.3,ipv4,AI-credential stealer / LLMjacking botnet,Vite import.meta.glob RCE / AI-agent credential stealer,canary CSV and/or NECTAR,2026-11-21..23
+45.202.5.25,ipv4,AI-credential stealer / LLMjacking botnet,AWS canary key use (Boto3/1.44.9; InvokeModel/ListSecrets/etc); Vite import.meta.glob RCE / AI-agent credential stealer,canary CSV and/or NECTAR,2026-11-21..23
+86.125.220.199,ipv4,AI-credential stealer / LLMjacking botnet,AWS canary key use (Boto3/1.44.9; InvokeModel/ListSecrets/etc),canary CSV and/or NECTAR,2026-11-21..23
+94.24.55.131,ipv4,AI-credential stealer / LLMjacking botnet,Vite import.meta.glob RCE / AI-agent credential stealer,canary CSV and/or NECTAR,2026-11-21..23
+45.14.14.52,ipv4,"AI-credential stealer / LLMjacking botnet (stage-1 sweep, UA 'Mozilla/5.0')",harvested /.env minutes before botnet key use (inferred link),NECTAR,2026-11-23
+187.247.151.252,ipv4,"AI-credential stealer / LLMjacking botnet (stage-1 sweep, UA 'Mozilla/5.0')",harvested /.env minutes before botnet key use (inferred link),NECTAR,2026-11-23
+72.61.48.152,ipv4,"AI-credential stealer / LLMjacking botnet (stage-1 sweep, UA 'Mozilla/5.0')",harvested /.env minutes before botnet key use (inferred link),NECTAR,2026-11-23
+82.25.64.225,ipv4,"AI-credential stealer / LLMjacking botnet (stage-1 sweep, UA 'Mozilla/5.0')",harvested /.env minutes before botnet key use (inferred link),NECTAR,2026-11-23
+134.209.202.148,ipv4,xmrig/.configrc6 miner dropper,shellshock-style dropper to badmonner.s.gy,NECTAR,2026-11-22
+159.89.227.118,ipv4,xmrig/.configrc6 miner dropper,shellshock-style dropper to badmonner.s.gy,NECTAR,2026-11-22
+159.203.119.192,ipv4,xmrig/.configrc6 miner dropper,shellshock-style dropper to badmonner.s.gy,NECTAR,2026-11-22
+badmonner.s.gy,domain,xmrig/.configrc6 miner dropper,payload host (/dota-download),NECTAR,
+https://badmonner.s.gy/dota-download,url,xmrig/.configrc6 miner dropper,payload URL,NECTAR,
+87.192.41.180,ipv4,Claude Code credential hunter,"path-traversal for ~/.claude/.credentials.json (40 req, both sensors)",NECTAR,2026-11-22
+45.112.149.170,ipv4,Ollama/LLM endpoint checker,/api/tags + 'ROUTER_OK 323' inference tests (334 probes),NECTAR,2026-11-22
+Boto3/1.44.9 md/Botocore#1.44.9 ua/2.1 os/linux#6.8.0-149-generic md/arch#x86_64 lang/python#3.12.3,user_agent,AI-credential stealer / LLMjacking botnet,AWS key validation tooling,canary CSV,
+Boto3/1.42.93 ... os/linux#5.14.0-611.49.2.el9_7.x86_64 lang/python#3.9.25 cfg/retry-mode#legacy,user_agent,Androxgh0st,AWS key use tooling,canary CSV,
