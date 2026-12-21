@@ -1,0 +1,23 @@
+title: Open WebUI OpenAI Connection Changed
+id: f4bcf8d9-0752-5156-ac10-11493f2263ea
+status: experimental
+description: Detects changes to Open WebUI OpenAI API connection settings. Attackers repoint connections to marker or attacker
+  URLs and insert their own keys.
+references:
+- Honeypot observations 2026-11-19 to 2026-12-21 (TLP:CLEAR)
+author: Anthony (independent honeypot research)
+date: '2026-12-21'
+tags:
+- attack.persistence
+- attack.t1098
+- attack.collection
+logsource:
+  category: webserver
+detection:
+  selection:
+    cs-method: POST
+    cs-uri-stem|contains: /openai/config/update
+  condition: selection
+falsepositives:
+- Administrators changing connections
+level: medium

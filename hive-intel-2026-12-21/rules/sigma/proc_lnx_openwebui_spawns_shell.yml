@@ -1,0 +1,41 @@
+title: Open WebUI or Python Web App Spawning Download-and-Execute Shell
+id: 77c2c922-e5f0-5ee8-9c5b-fb514e2a3c6b
+status: experimental
+description: Detects a Python process (such as Open WebUI loading a malicious Function or Tool) spawning a shell that downloads
+  and runs a script. Malicious Functions run at import, before any chat.
+references:
+- Honeypot observations 2026-11-19 to 2026-12-18 (TLP:CLEAR)
+author: Anthony (independent honeypot research)
+date: '2026-12-18'
+tags:
+- attack.execution
+- attack.t1059.004
+- attack.initial-access
+- attack.t1190
+logsource:
+  product: linux
+  category: process_creation
+detection:
+  sel_parent:
+    ParentImage|contains: python
+  sel_shell:
+    Image|endswith:
+    - /sh
+    - /bash
+    - /dash
+    - /busybox
+  sel_dl:
+    CommandLine|contains:
+    - 'curl '
+    - 'wget '
+    - base64 -d
+  sel_pipe:
+    CommandLine|contains:
+    - '| sh'
+    - '|sh'
+    - '| bash'
+    - '|bash'
+  condition: sel_parent and sel_shell and sel_dl and sel_pipe
+falsepositives:
+- Python installers or build scripts that pipe a script into sh
+level: high

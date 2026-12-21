@@ -1,0 +1,24 @@
+title: File Created in Known Dropper Paths (/dev/.sp, /var/tmp/.c2)
+id: f9f888b5-16f9-50cd-b184-c12ba89cc304
+status: experimental
+description: Detects creation of files used by the Spider bot loader and the xmrig dropper.
+references:
+- Honeypot observations 2026-11-19 to 2026-12-18 (TLP:CLEAR)
+author: Anthony (independent honeypot research)
+date: '2026-12-18'
+tags:
+- attack.persistence
+- attack.defense-evasion
+- attack.t1564.001
+logsource:
+  product: linux
+  category: file_event
+detection:
+  selection:
+    TargetFilename|startswith:
+    - /dev/.sp
+    - /var/tmp/.c2/
+  condition: selection
+falsepositives:
+- Unlikely
+level: high

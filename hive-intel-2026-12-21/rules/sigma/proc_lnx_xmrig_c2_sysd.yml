@@ -1,0 +1,29 @@
+title: xmrig Miner Disguised as sysd in /var/tmp/.c2
+id: 7cd361bc-2205-568b-ad90-25a4f7a58321
+status: experimental
+description: Detects the xmrig dropper that installs the miner as /var/tmp/.c2/sysd, seen delivered through malicious Open
+  WebUI Functions.
+references:
+- Honeypot observations 2026-11-19 to 2026-12-18 (TLP:CLEAR)
+author: Anthony (independent honeypot research)
+date: '2026-12-18'
+tags:
+- attack.impact
+- attack.t1496
+- attack.defense-evasion
+- attack.t1036.005
+logsource:
+  product: linux
+  category: process_creation
+detection:
+  sel_img:
+    Image|endswith: /.c2/sysd
+  sel_cmd:
+    CommandLine|contains:
+    - /var/tmp/.c2/sysd
+    - /xmrig-lin
+    - TNpE8YMAVPC9gioq2BrZ3ogGEzivERxLCx
+  condition: sel_img or sel_cmd
+falsepositives:
+- Unlikely
+level: high

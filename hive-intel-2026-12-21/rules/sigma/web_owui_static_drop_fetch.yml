@@ -1,0 +1,23 @@
+title: Open WebUI Static Drop File Retrieved
+id: 34b9f022-4a91-5234-bdf0-2c5857906d68
+status: experimental
+description: Detects retrieval of attacker drop files written into Open WebUI static folder (r829_<hex>.txt and similar random
+  .txt names).
+references:
+- Honeypot observations 2026-11-19 to 2026-12-21 (TLP:CLEAR)
+author: Anthony (independent honeypot research)
+date: '2026-12-21'
+tags:
+- attack.exfiltration
+- attack.t1041
+logsource:
+  category: webserver
+detection:
+  sel_path:
+    cs-uri-stem|startswith: /static/
+  sel_name:
+    cs-uri-stem|re: ^/static/[a-z0-9]{2,8}_[0-9a-f]{8,}\.txt$
+  condition: sel_path and sel_name
+falsepositives:
+- Unlikely
+level: high

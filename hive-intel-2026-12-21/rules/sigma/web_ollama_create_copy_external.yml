@@ -1,0 +1,25 @@
+title: Ollama Model Create or Copy Request
+id: cfbfce46-da06-545b-a836-32e21deb3c12
+status: experimental
+description: Detects Ollama /api/create and /api/copy calls. Attackers used them to rebuild models with hidden trigger system
+  prompts and to try reading local files such as /etc/passwd. Alert on any from outside your admin hosts.
+references:
+- Honeypot observations 2026-11-19 to 2026-12-21 (TLP:CLEAR)
+author: Anthony (independent honeypot research)
+date: '2026-12-21'
+tags:
+- attack.persistence
+- attack.t1554
+- attack.collection
+logsource:
+  category: webserver
+detection:
+  selection:
+    cs-method: POST
+    cs-uri-stem:
+    - /api/create
+    - /api/copy
+  condition: selection
+falsepositives:
+- Administrators creating models
+level: medium

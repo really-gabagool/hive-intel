@@ -1,0 +1,36 @@
+title: Spider Bot Loader Execution
+id: c69194c1-4d24-5888-b534-581afe1c58b7
+status: experimental
+description: 'Detects the Spider bot loader seen delivered through malicious Open WebUI Functions: download to /dev/.sp and
+  launch with SPIDER_NAME=selfrep.'
+references:
+- Honeypot observations 2026-11-19 to 2026-12-18 (TLP:CLEAR)
+author: Anthony (independent honeypot research)
+date: '2026-12-18'
+tags:
+- attack.execution
+- attack.t1059.004
+- attack.command-and-control
+- attack.t1105
+logsource:
+  product: linux
+  category: process_creation
+detection:
+  sel_path:
+    CommandLine|contains:
+    - /dev/.sp
+  sel_tool:
+    CommandLine|contains:
+    - wget
+    - curl
+    - busybox
+    - chmod
+    - SPIDER_NAME=
+  sel_name:
+    CommandLine|contains: SPIDER_NAME=selfrep
+  sel_port:
+    CommandLine|contains: :48180/spider.
+  condition: (sel_path and sel_tool) or sel_name or sel_port
+falsepositives:
+- Unlikely
+level: critical

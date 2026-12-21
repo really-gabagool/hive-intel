@@ -1,0 +1,24 @@
+title: authorized_keys Written by a Python Process
+id: 08deb1f6-69c6-5d11-87c5-37b5ae0e4722
+status: experimental
+description: Detects a Python process (such as an MCP server or AI agent tool) writing an SSH authorized_keys file, as seen
+  when attackers abuse exposed MCP shell/file tools for persistence.
+references:
+- Honeypot observations 2026-11-19 to 2026-12-21 (TLP:CLEAR)
+author: Anthony (independent honeypot research)
+date: '2026-12-21'
+tags:
+- attack.persistence
+- attack.t1098.004
+logsource:
+  product: linux
+  category: file_event
+detection:
+  sel_file:
+    TargetFilename|endswith: /.ssh/authorized_keys
+  sel_proc:
+    Image|contains: python
+  condition: sel_file and sel_proc
+falsepositives:
+- Configuration management written in Python (Ansible, Salt) - exclude known hosts or users
+level: high

@@ -1,0 +1,24 @@
+title: LiteLLM Key List Requesting Full Keys
+id: 0595a8c7-f251-5bcf-bf39-47aa4ad38ae1
+status: experimental
+description: Detects LiteLLM proxy requests that ask /key/list to return full key values, seen after master-key abuse.
+references:
+- Honeypot observations 2026-11-19 to 2026-12-18 (TLP:CLEAR)
+author: Anthony (independent honeypot research)
+date: '2026-12-18'
+tags:
+- attack.credential-access
+- attack.t1528
+logsource:
+  category: webserver
+detection:
+  sel_uri:
+    cs-uri-stem|startswith: /key/list
+  sel_q:
+    cs-uri-query|contains:
+    - return_full_key=true
+    - return_full_object=true
+  condition: sel_uri and sel_q
+falsepositives:
+- Administrators exporting keys on purpose
+level: high

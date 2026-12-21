@@ -1,0 +1,29 @@
+title: Open WebUI Function/Tool Creation or Config Export
+id: 3000bf91-0fe1-5b90-b33c-7718b69035d0
+status: experimental
+description: Detects creation of Open WebUI Functions or Tools and config exports. Attackers sign up, gain admin on fresh
+  instances, then upload Functions that run on import. Alert on any outside your change process.
+references:
+- Honeypot observations 2026-11-19 to 2026-12-18 (TLP:CLEAR)
+author: Anthony (independent honeypot research)
+date: '2026-12-18'
+tags:
+- attack.initial-access
+- attack.t1190
+- attack.execution
+- attack.t1059.006
+logsource:
+  category: webserver
+detection:
+  sel_create:
+    cs-method: POST
+    cs-uri-stem|contains:
+    - /api/v1/functions/create
+    - /api/v1/tools/create
+  sel_export:
+    cs-method: GET
+    cs-uri-stem|contains: /api/v1/configs/export
+  condition: sel_create or sel_export
+falsepositives:
+- Administrators installing Functions or Tools
+level: medium

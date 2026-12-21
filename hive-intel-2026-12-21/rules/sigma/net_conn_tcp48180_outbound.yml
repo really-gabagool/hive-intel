@@ -1,0 +1,22 @@
+title: Outbound Connection to TCP 48180 (Spider Bot Distribution Port)
+id: c58fe0df-ac7c-59d0-b93a-e5f55089f2ee
+status: experimental
+description: Detects outbound connections to TCP 48180, used by all three Spider bot download servers seen.
+references:
+- Honeypot observations 2026-11-19 to 2026-12-18 (TLP:CLEAR)
+author: Anthony (independent honeypot research)
+date: '2026-12-18'
+tags:
+- attack.command-and-control
+- attack.t1571
+logsource:
+  product: linux
+  category: network_connection
+detection:
+  selection:
+    DestinationPort: 48180
+    Initiated: 'true'
+  condition: selection
+falsepositives:
+- Rare applications using this port
+level: medium
